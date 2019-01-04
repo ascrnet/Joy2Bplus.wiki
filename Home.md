@@ -11,9 +11,13 @@ El joystick solo usa 6 pines de los 9 que tiene el conector, aquí en esta image
 
 Entonces tenemos 4 pines para el movimiento (del 1 al 4) el pin 8 que es tierra y por último el pin 6 que es el botón. Como vemos tenemos 3 pines libres que son 5, 9 y 7 que no se usan. Por eso el cable de los joystick solo tiene 6 cables y no 9.
 
-Ahora revisemos el paddle usa 6 también pero son diferentes al joystick, tal como se muestra en la imagen siguiente: 
+Ahora revisemos el paddle usa 6 también pero son diferentes al joystick, tal como se muestra en la siguiente imagen: 
 
 ![paddle](https://github.com/ascrnet/TestJoy2B/blob/master/img/paddle.gif)
+
+Ahora vemos claramente que desde aquí salen 2 paddles solo usando un puerto de joystick. El paddle izquierdo seria pin 5 y 7 para el movimiento,  pin 4 y 8 para el botón del mismo. El paddle derecho seria 9 y 7 para el movimiento, pin 3 y 8 para su botón.
+
+Después de revisar ambos controles vemos claramente que podemos usar los pines 5,9 y el 7. Para usarlo como botón. Esto se puede hacer si unimos los pines 5 con el 7 el Atari marca 1, si no están unidos marca 224 en la posición de memoria PADDL0.
 
 
 ## Modificación del cable
