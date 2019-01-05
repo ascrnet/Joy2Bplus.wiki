@@ -19,5 +19,14 @@ Ahora vemos claramente que desde aquí salen 2 paddles solo usando un puerto de 
 
 Después de revisar ambos controles vemos claramente que podemos usar los pines 5,9 y el 7. Para usarlo como botón. Esto se puede hacer si unimos los pines 5 con el 7 el Atari marca 1, si no están unidos marca 224 en la posición de memoria PADDL0.
 
+## Modificación 
 
-## Modificación del cable
+En resumen vamos a incluir en el joystick los pines propios más los pines 5, 9 y 7 o sea necesitamos un cable que contenga los 9 pines. Puedes hacer el cable tú mismo o usar uno de sega o de alguna consola que use como conector un DB9. La unión de todos los cables debería quedar como este esquema
+
+Con esto tenemos 2 botones más, usando el movimiento de los paddles izquierdo y derecho. 
+
+## ¡¡¡ Advertencia !!!
+
+Ojo con el pin 7 ya que este tiene +5 vol y solo puede ser conectado con los pines 5 o 9 con cualquier otro puede dañar el puerto de conexión de joystick del Atari.
+
+
