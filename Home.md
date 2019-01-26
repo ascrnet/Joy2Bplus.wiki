@@ -25,10 +25,8 @@ En resumen vamos a incluir en el joystick los pines propios más los pines 5, 9 
 
 ![joystick2b](https://github.com/ascrnet/TestJoy2B/blob/master/img/joy2b.png)
 
-Con esto tenemos 2 botones más, usando el movimiento de los paddles izquierdo y derecho. 
+Con esto tenemos 2 botones más, usando el movimiento de los paddles izquierdo y derecho. Un detalle la resistencia 330 ohms puede ser de 1/4 o 1/2 watt
 
-## ¡¡¡ Advertencia !!!
+## Compatibilidad
 
-Ojo con el pin 7 ya que este tiene +5 vol y solo puede ser conectado con los pines 5 o 9 con cualquier otro puede dañar el puerto de conexión de joystick del Atari. :+1: 
-``````
-
+Esta versión 1.1 es compatible con ATARI 2600 para usar el segundo botón en juegos modificados :+1:
