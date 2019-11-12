@@ -21,4 +21,4 @@ All games here are modified to have support for Joy 2B+
 |Spy Hunter| Support is added by holding the keys |
 |Star Maze| Support is added by holding the keys |
 |Star Raiders II| Support is added by holding the keys |
-|Twilight World| ESPACE is removed and support is added |
+|Twilight World| SPACE is removed and support is added |
