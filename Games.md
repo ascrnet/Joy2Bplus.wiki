@@ -6,7 +6,7 @@ All games here are modified to have support for Joy 2B+
 |Boulder Dash II| ESC and OPTION are removed and support is added |
 |Boulder Dash| ESC and OPTION are removed and support is added |
 |Culmins| SPACE is removed and support is added |
-|Defender| Support is added by holding the keys |
+|Defender| the keys were removed and support was added |
 |Dropzone| Support is added by holding the keys |
 |Gigablast|Support is added by holding the keys |
 |Green Beret| SPACE is removed and support is added |
