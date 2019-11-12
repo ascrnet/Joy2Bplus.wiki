@@ -5,3 +5,5 @@ A continuación tiene que seleccionar el lenguaje para seguir las instrucciones 
 
 * [Español (Spanish)](../wiki/Instrucciones)
 * [Ingles (English)](../wiki/Instructions)
+
+[Modified game details](../wiki/Games)
