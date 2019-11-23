@@ -1,12 +1,12 @@
 All games here are modified to have support for Joy 2B+
 
-| Name of the game| number of buttons | Change |
+| Name of the game| Number of buttons | Change |
 | --- | --- | --- |
 |Airstrike II| 2 | SPACE is removed and support is added |
 |Boulder Dash II| 3 | ESC and OPTION are removed and support is added |
 |Boulder Dash| 3 | ESC and OPTION are removed and support is added |
 |Culmins| 2 | SPACE is removed and support is added |
-|Defender| 3 | the keys were removed and support was added |
+|Defender| 3 | The keys were removed and support was added |
 |Dropzone| 3 | Support is added by holding the keys |
 |Gigablast| 2 |Support is added by holding the keys |
 |Green Beret| 2 | SPACE is removed and support is added |
