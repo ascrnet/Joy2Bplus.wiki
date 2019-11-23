@@ -2,23 +2,23 @@ All games here are modified to have support for Joy 2B+
 
 | Name of the game| number of buttons | Change |
 | --- | --- | --- |
-|Airstrike II| --- | SPACE is removed and support is added |
-|Boulder Dash II| --- | ESC and OPTION are removed and support is added |
-|Boulder Dash| --- | ESC and OPTION are removed and support is added |
-|Culmins| --- | SPACE is removed and support is added |
-|Defender| --- | the keys were removed and support was added |
-|Dropzone| --- | Support is added by holding the keys |
-|Gigablast| --- |Support is added by holding the keys |
-|Green Beret| --- | SPACE is removed and support is added |
-|Hardball|  --- |Support is added by holding the keys |
-|Last Starfighter|  --- |Support is added by holding the keys |
-|Lode Runner| --- | Support is added by holding the keys |
-|Raid Over Moscow|  --- |Support is added by holding the keys |
-|Reardoor|  --- |Keys 1,2,3 are removed and support is added |
-|Roxblox|  --- |ESC is removed and support is added |
-|Screaming Wings| --- | D and SPACE are removed and support is added |
-|Shamus Case II|  --- |SPACE is removed and support is added |
-|Spy Hunter| --- | Support is added by holding the keys |
-|Star Maze|  --- |Support is added by holding the keys |
-|Star Raiders II|  --- |Support is added by holding the keys |
-|Twilight World| --- | SPACE is removed and support is added |
+|Airstrike II| 2 | SPACE is removed and support is added |
+|Boulder Dash II| 3 | ESC and OPTION are removed and support is added |
+|Boulder Dash| 3 | ESC and OPTION are removed and support is added |
+|Culmins| 2 | SPACE is removed and support is added |
+|Defender| 3 | the keys were removed and support was added |
+|Dropzone| 3 | Support is added by holding the keys |
+|Gigablast| 2 |Support is added by holding the keys |
+|Green Beret| 2 | SPACE is removed and support is added |
+|Hardball|  2 |Support is added by holding the keys |
+|Last Starfighter|  2 |Support is added by holding the keys |
+|Lode Runner| 2 | Support is added by holding the keys |
+|Raid Over Moscow| 2 |Support is added by holding the keys |
+|Reardoor| 3 |Keys 1,2,3 are removed and support is added |
+|Roxblox|  2 |ESC is removed and support is added |
+|Screaming Wings| 3 | D and SPACE are removed and support is added |
+|Shamus Case II|  2 |SPACE is removed and support is added |
+|Spy Hunter| 2 | Support is added by holding the keys |
+|Star Maze|  2 |Support is added by holding the keys |
+|Star Raiders II| 2 |Support is added by holding the keys |
+|Twilight World| 2 | SPACE is removed and support is added |
