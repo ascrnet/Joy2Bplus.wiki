@@ -1,6 +1,6 @@
 All the games here are modified to have support for Joy 2B+ these can be tested from the Altirra 3.20 emulator, below is a video of how it is done
 
-https://www.youtube.com/watch?v=EOBmjwyS6Fs
+[![Video](https://img.youtube.com/vi/EOBmjwyS6Fs/0.jpg)](https://www.youtube.com/watch?v=EOBmjwyS6Fs)
 
 | Name of the game| Number of buttons | Change |
 | --- | --- | --- |
