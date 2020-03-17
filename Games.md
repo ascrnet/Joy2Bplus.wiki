@@ -1,4 +1,4 @@
-All the games here are modified to have support for Joy 2B + these can be tested from the Altirra 3.20 emulator, below is a video of how it is done
+All the games here are modified to have support for Joy 2B+ these can be tested from the Altirra 3.20 emulator, below is a video of how it is done
 
 https://www.youtube.com/watch?v=EOBmjwyS6Fs
 
