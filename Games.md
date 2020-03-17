@@ -8,6 +8,7 @@ https://www.youtube.com/watch?v=EOBmjwyS6Fs
 |Boulder Dash II| 3 | ESC and OPTION are removed and support is added |
 |Boulder Dash| 3 | ESC and OPTION are removed and support is added |
 |Culmins| 2 | SPACE is removed and support is added |
+|Cultivation| 2 | SPACE is removed and support is added |
 |Defender| 3 | The keys were removed and support was added |
 |Dropzone| 3 | Support is added by holding the keys |
 |Gigablast| 2 |Support is added by holding the keys |
