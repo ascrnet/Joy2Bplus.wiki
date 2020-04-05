@@ -21,6 +21,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Roxblox|  2 |ESC is removed and support is added |
 |Runner Bear|2|Select the type of joystick to use, the first button to shoot|
 |Moon Patrol redux| 3|Select the type of joystick to use, one shot forward, two shot up and the last jump |
+|Night Mission| 2 | Remove button from second player and added support |
 |Screaming Wings| 3 | D and SPACE are removed and support is added |
 |Shamus Case II|  2 |SPACE is removed and support is added |
 |Spy Hunter| 2 | Support is added by holding the keys |
