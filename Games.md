@@ -27,6 +27,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Spy Hunter| 2 | Support is added by holding the keys |
 |Star Maze|  2 |Support is added by holding the keys |
 |Star Raiders II| 2 |Support is added by holding the keys |
+|Thrust| 2 |SELECT is removed and support is added  |
 |Twilight World| 2 | SPACE is removed and support is added |
 
 [Download each game](https://github.com/ascrnet/TestJoy2B/tree/master/games)
