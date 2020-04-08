@@ -14,7 +14,9 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Gigablast| 2 |Support is added by holding the keys |
 |Green Beret| 2 | SPACE is removed and support is added |
 |Hardball|  2 |Support is added by holding the keys |
+|Kason's Tower| 2|address below is removed and bracket is added|
 |Last Starfighter|  2 |Support is added by holding the keys |
+|Line-Up|2|support is added to undo two pieces per level|
 |Lode Runner| 2 | Support is added by holding the keys |
 |Raid Over Moscow| 2 |Support is added by holding the keys |
 |Reardoor| 3 |Keys 1,2,3 are removed and support is added |
