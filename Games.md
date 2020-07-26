@@ -5,6 +5,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 | Name of the game| Number of buttons | Change |
 | --- | --- | --- |
 |Airstrike II| 2 | SPACE is removed and support is added |
+|Bellum|2| now with separate fire (Button 1) and bomb (Button 2) buttons|
 |Boulder Dash II| 3 | ESC and OPTION are removed and support is added |
 |Boulder Dash| 3 | ESC and OPTION are removed and support is added |
 |Culmins| 2 | SPACE is removed and support is added |
