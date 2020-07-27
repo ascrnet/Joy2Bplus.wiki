@@ -3,7 +3,7 @@
 Here I will explain in a fast and simple way the change to be made in the joystick cable to have 1 or 2 more buttons.
 Schematic
 
-## Esquemáticos 
+## Schematics 
 The joystick ports of Atari is a DB9 that means it has nine pins for communication, which are used for different control devices such as joystick, paddle, etc.
 
 The joystick only uses 6 pins of the 9 that the connector has, here in this image you can clearly see what they are exactly:
