@@ -30,4 +30,4 @@ With this we have 2 more buttons, using the movement of the left and right paddl
 
 ## Compatibility
 
-This version 1.1 is compatible with ATARI 2600 to use the second button in modified games :+1:
+This version 1.1 is compatible with ATARI 2600 and Genesis controller to use the second button in modified games :+1:
