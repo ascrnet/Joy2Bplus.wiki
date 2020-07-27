@@ -5,7 +5,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 | Name of the game| Number of buttons | Change |
 | --- | --- | --- |
 |Airstrike II| 2 | SPACE is removed and support is added |
-|Bellum|2| now with separate fire (Button 1) and bomb (Button 2) buttons|
+|Bellum|2| Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |Boulder Dash II| 3 | ESC and OPTION are removed and support is added |
 |Boulder Dash| 3 | ESC and OPTION are removed and support is added |
 |Countermeasure|2|  Button 1 Shoot and Button 2 Hold while moving the joystick to aim the turret|
@@ -32,7 +32,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Spy Hunter| 2 | Support is added by holding the keys |
 |Star Maze|  2 |Support is added by holding the keys |
 |Star Raiders II| 2 |Support is added by holding the keys |
-|The Dreadnaught Factor|2| now with separate fire (Button 1) and bomb (Button 2) buttons|
+|The Dreadnaught Factor|2| Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |Thrust| 2 |SELECT is removed and support is added  |
 |Twilight World| 2 | SPACE is removed and support is added |
 
