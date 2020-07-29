@@ -28,7 +28,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Night Mission| 2 | Remove button from second player and added support |
 |Screaming Wings| 3 | D and SPACE are removed and support is added |
 |Screaming Wings 2020| 3 | D and SPACE are removed and support is added |
-|Shamus Case II|  2 |SPACE is removed and support is added |
+|Shamus Case II|  2 |See the map use button 2 (before it was with the space key)|
 |Spy Hunter| 2 | Support is added by holding the keys |
 |Star Maze|  2 |Support is added by holding the keys |
 |Star Raiders II| 2 |Support is added by holding the keys |
