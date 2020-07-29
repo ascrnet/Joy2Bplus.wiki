@@ -32,7 +32,9 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Spy Hunter| 2 | Support is added by holding the keys |
 |Star Maze|  2 |Support is added by holding the keys |
 |Star Raiders II| 2 |Support is added by holding the keys |
-|The Dreadnaught Factor|2| Now with separate fire (Button 1) and bomb (Button 2) buttons|
+|Stratos|2|Button 1: Shoot and button 2: Activate repair ship (formerly activated via the Space Bar) | 
+|Super Cobra|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
+|The Dreadnaught Factor|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |Thrust| 2 |SELECT is removed and support is added  |
 |Twilight World| 2 | SPACE is removed and support is added |
 
