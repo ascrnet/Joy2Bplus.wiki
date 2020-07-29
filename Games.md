@@ -21,7 +21,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Line-Up|2|support is added to undo two pieces per level|
 |Lode Runner| 2 | Support is added by holding the keys |
 |Raid Over Moscow| 2 |Support is added by holding the keys |
-|Reardoor| 3 |Keys 1,2,3 are removed and support is added |
+|Reardoor| 3 |To shoot on the first door use button 1 on the second door button 2 and on the third door button 3 (previously it was with the keys 1,2, and 3)|
 |Roxblox|  2 |ESC is removed and support is added |
 |Runner Bear|2|Select the type of joystick to use, the first button to shoot|
 |Moon Patrol redux| 3|Select the type of joystick to use, one shot forward, two shot up and the last jump |
