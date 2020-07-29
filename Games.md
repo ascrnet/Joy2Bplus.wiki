@@ -9,8 +9,8 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Boulder Dash II| 3 | ESC and OPTION are removed and support is added |
 |Boulder Dash| 3 | ESC and OPTION are removed and support is added |
 |Countermeasure|2|  Button 1 Shoot and Button 2 Hold while moving the joystick to aim the turret|
-|Culmins| 2 | SPACE is removed and support is added |
-|Cultivation| 2 | SPACE is removed and support is added |
+|Culmins| 2 |Reset the level use button 2 (before it was with the space key)|
+|Cultivation| 2 |Reset the level use button 2 (before it was with the space key)|
 |Defender| 3 | The keys were removed and support was added |
 |Dropzone| 3 | Support is added by holding the keys |
 |Gigablast| 2 |Support is added by holding the keys |
