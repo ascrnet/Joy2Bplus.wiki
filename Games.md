@@ -6,8 +6,8 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 | --- | --- | --- |
 |Airstrike II| 2 |Drop bombs use button 2 (before it was with the space key)|
 |Bellum|2| Now with separate fire (Button 1) and bomb (Button 2) buttons|
-|Boulder Dash II| 3 | ESC and OPTION are removed and support is added |
-|Boulder Dash| 3 | ESC and OPTION are removed and support is added |
+|Boulder Dash II| 3 |Button 2 resets the level and button 3 returns to the menu (previously the ESC and OPTION keys were used)|
+|Boulder Dash| 3 |Button 2 resets the level and button 3 returns to the menu (previously the ESC and OPTION keys were used)|
 |Countermeasure|2|  Button 1 Shoot and Button 2 Hold while moving the joystick to aim the turret|
 |Culmins| 2 |Reset the level use button 2 (before it was with the space key)|
 |Cultivation| 2 |Reset the level use button 2 (before it was with the space key)|
