@@ -15,6 +15,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Dropzone| 3 | Support is added by holding the keys |
 |Gigablast| 2 |Support is added by holding the keys |
 |Green Beret| 2 |Button 1: knife use and button 2: shoot bazooka (formerly activated via the Space Bar)|
+|Gremlins|2|Button 1: Sword and button 2: Flash Cube (formerly Shift)|
 |Hardball|  2 |Support is added by holding the keys |
 |Kason's Tower| 2|address below is removed and bracket is added|
 |Last Starfighter|  2 |Support is added by holding the keys |
