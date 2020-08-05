@@ -5,6 +5,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 | Name of the game| Number of buttons | Change |
 | --- | --- | --- |
 |Airstrike II| 2 |Drop bombs use button 2 (before it was with the space key)|
+|Bandits|2|Button 1 shoot and Button 2Activate Shield - hold to continue using the shield (formerly UP on controller 1), release to stop using the shield (formerly DOWN on controller 1).|
 |Bellum|2| Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |Boulder Dash II| 3 |Button 2 resets the level and button 3 returns to the menu (previously the ESC and OPTION keys were used)|
 |Boulder Dash| 3 |Button 2 resets the level and button 3 returns to the menu (previously the ESC and OPTION keys were used)|
