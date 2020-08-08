@@ -32,6 +32,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Night Mission| 2 |Left palette button 1 and right palette button 2 (previously two joysticks connected)|
 |Screaming Wings| 3 | D and SPACE are removed and support is added |
 |Screaming Wings 2020| 3 | D and SPACE are removed and support is added |
+|Seafox|2|Button 1 Shoot torpedo upward and button 2 Shoot torpedo to the right (former controls: Tap and release button 1 to shoot a torpedo upward; hold down the button to shoot a torpedo to the right)|
 |Shamus Case II|  2 |See the map use button 2 (before it was with the space key)|
 |Spy Hunter| 2 | Support is added by holding the keys |
 |Star Maze|  2 |Support is added by holding the keys |
