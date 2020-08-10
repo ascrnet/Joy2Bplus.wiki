@@ -7,9 +7,11 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Airstrike II| 2 |Drop bombs use button 2 (before it was with the space key)|
 |Airstrike |2 | Button 1 Shoot and button 2 Bomb (formerly Space Bar) |
 |Bandits|2|Button 1 shoot and Button 2 Activate Shield - hold to continue using the shield (formerly UP on controller 1), release to stop using the shield (formerly DOWN on controller 1).|
+|Beamrider|2|Button 1 Shoot and button 2 Missile (formerly UP on the controller) |
 |Bellum|2| Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |Boulder Dash II| 3 |Button 2 resets the level and button 3 returns to the menu (previously the ESC and OPTION keys were used)|
 |Boulder Dash| 3 |Button 2 resets the level and button 3 returns to the menu (previously the ESC and OPTION keys were used)|
+|Commando|2|Button 1 Shoot and button 2 Throw Grenade (formerly Down + Button 1)| 
 |Conan |2 | Button 1 Throw Sword and button 2 Jump (formerly UP on the controller) |
 |Countermeasure|2|  Button 1 Shoot and Button 2 Hold while moving the joystick to aim the turret|
 |Culmins| 2 |Reset the level use button 2 (before it was with the space key)|
