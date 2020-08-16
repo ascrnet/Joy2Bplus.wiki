@@ -6,7 +6,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 | --- | --- | --- |
 |Airstrike II| 2 |Drop bombs use button 2 (before it was with the space key)|
 |Airstrike |2 | Button 1 Shoot and button 2 Bomb (formerly Space Bar) |
-|Bandits|2|Button 1 shoot and Button 2 Activate Shield - hold to continue using the shield (formerly UP on controller 1), release to stop using the shield (formerly DOWN on controller 1).|
+|Bandits|2|Button 1 shoot and Button 2 Activate Shield - hold to continue using the shield (formerly UP on controller 1), release to stop using the shield (formerly DOWN on controller 1)|
 |Beamrider|2|Button 1 Shoot and button 2 Missile (formerly UP on the controller) |
 |Bellum|2| Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |Boulder Dash II| 3 |Button 2 resets the level and button 3 returns to the menu (previously the ESC and OPTION keys were used)|
@@ -26,27 +26,27 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Hardball|  2 |Support is added by holding the keys |
 |James Bond|2| Button 1 Air missiles and button 2 Flare Bombs (formerly Fire button Air missiles and flare bombs) |
 |Kason's Tower| 2| Button 2 ducks (previously joystick down)|
-|Last Starfighter|  2 |Support is added by holding the keys |
-|Line-Up|2|button 2 undo piece (the same thing happens with the SHIFT key)|
+|Last Starfighter| 2 |Support is added by holding the keys |
+|Line-Up|2|Button 2 undo piece (the same thing happens with the SHIFT key)|
 |Lode Runner| 2 | Support is added by holding the keys |
 |Raid Over Moscow| 2 |Support is added by holding the keys |
 |Reardoor| 3 |To shoot on the first door use button 1 on the second door button 2 and on the third door button 3 (previously it was with the keys 1,2, and 3)|
 |Roxblox|  2 |ESC is removed and support is added |
 |Runner Bear|2|Select the type of joystick to use, the first button to shoot|
-|Satan's Hollow|2| Button 1 Shoot and button 2 Shield (Fire button shoot and Joystick Down Shield) |
+|Satan's Hollow|2|Button 1 Shoot and button 2 Shield (Fire button shoot and Joystick Down Shield) |
 |Moon Patrol redux| 3|Select the type of joystick to use, one shot forward, two shot up and the last jump |
 |Night Mission| 2 |Left palette button 1 and right palette button 2 (previously two joysticks connected)|
 |Screaming Wings| 3 |Button 2 360° rotation and button 3 pump (previously the space key and D key were used) |
-|Screaming Wings 2020| 3 | Button 2 360° rotation and button 3 pump (previously the space key and D key were used) |
+|Screaming Wings 2020| 3 |Button 2 360° rotation and button 3 pump (previously the space key and D key were used) |
 |Seafox|2|Button 1 Shoot torpedo upward and button 2 Shoot torpedo to the right (former controls: Tap and release button 1 to shoot a torpedo upward; hold down the button to shoot a torpedo to the right)|
 |Shamus Case II|  2 |See the map use button 2 (before it was with the space key)|
-|Spy Hunter| 2 | Support is added by holding the keys |
+|Spy Hunter| 2 |Support is added by holding the keys |
 |Star Maze|  2 |Support is added by holding the keys |
 |Star Raiders II| 2 |Support is added by holding the keys |
-|Stratos|2|Button 1: Shoot and button 2: Activate repair ship (formerly activated via the Space Bar) | 
+|Stratos|2|Button 1 Shoot and button 2 Activate repair ship (formerly activated via the Space Bar) | 
 |Super Cobra|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |The Dreadnaught Factor|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
-|Thrust| 2 |SELECT is removed and support is added  |
-|Twilight World| 2 | SPACE is removed and support is added |
+|Thrust| 2 |SELECT is removed and support is added |
+|Twilight World| 2 | SPACE is removed and support is added|
 
 [Download each game](https://github.com/ascrnet/TestJoy2B/tree/master/games)
