@@ -47,6 +47,6 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Super Cobra|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |The Dreadnaught Factor|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |Thrust| 2 |SELECT is removed and support is added |
-|Twilight World| 2 | SPACE is removed and support is added|
+|Twilight World| 2 | Button 2 activates invincibility (previously it was a space key)|
 
 [Download each game](https://github.com/ascrnet/TestJoy2B/tree/master/games)
