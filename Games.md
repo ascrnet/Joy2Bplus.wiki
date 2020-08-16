@@ -19,10 +19,12 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Cultivation| 2 |Reset the level use button 2 (before it was with the space key)|
 |Defender| 3 | The keys were removed and support was added |
 |Dropzone| 3 | Support is added by holding the keys |
+|Gauntlet| 2 | Button 1 Fire and button 2 Magic (formerly Fire Button and magic Space bar|  
 |Gigablast| 2 |Support is added by holding the keys |
 |Green Beret| 2 |Button 1: knife use and button 2: shoot bazooka (formerly activated via the Space Bar)|
 |Gremlins|2|Button 1: Sword and button 2: Flash Cube (formerly Shift)|
 |Hardball|  2 |Support is added by holding the keys |
+|James Bond|2| Button 1 Air missiles and button 2 Flare Bombs (formerly Fire button Air missiles and flare bombs) |
 |Kason's Tower| 2|address below is removed and bracket is added|
 |Last Starfighter|  2 |Support is added by holding the keys |
 |Line-Up|2|button 2 undo piece (the same thing happens with the SHIFT key)|
@@ -31,6 +33,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Reardoor| 3 |To shoot on the first door use button 1 on the second door button 2 and on the third door button 3 (previously it was with the keys 1,2, and 3)|
 |Roxblox|  2 |ESC is removed and support is added |
 |Runner Bear|2|Select the type of joystick to use, the first button to shoot|
+|Satan's Hollow|2| Button 1 Shoot and button 2 Shield (Fire button shoot and Joystick Down Shield) |
 |Moon Patrol redux| 3|Select the type of joystick to use, one shot forward, two shot up and the last jump |
 |Night Mission| 2 |Left palette button 1 and right palette button 2 (previously two joysticks connected)|
 |Screaming Wings| 3 | D and SPACE are removed and support is added |
