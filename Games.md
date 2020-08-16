@@ -21,8 +21,8 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Dropzone| 3 | Support is added by holding the keys |
 |Gauntlet| 2 | Button 1 Fire and button 2 Magic (formerly Fire Button and magic Space bar|  
 |Gigablast| 2 |Support is added by holding the keys |
-|Green Beret| 2 |Button 1: knife use and button 2: shoot bazooka (formerly activated via the Space Bar)|
-|Gremlins|2|Button 1: Sword and button 2: Flash Cube (formerly Shift)|
+|Green Beret| 2 |Button 1 knife use and button 2 shoot bazooka (formerly activated via the Space Bar)|
+|Gremlins|2|Button 1 Sword and button 2 Flash Cube (formerly Shift)|
 |Hardball|  2 |Support is added by holding the keys |
 |James Bond|2| Button 1 Air missiles and button 2 Flare Bombs (formerly Fire button Air missiles and flare bombs) |
 |Kason's Tower| 2| Button 2 ducks (previously joystick down)|
@@ -41,7 +41,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Seafox|2|Button 1 Shoot torpedo upward and button 2 Shoot torpedo to the right (former controls: Tap and release button 1 to shoot a torpedo upward; hold down the button to shoot a torpedo to the right)|
 |Shamus Case II|  2 |See the map use button 2 (before it was with the space key)|
 |Spy Hunter| 2 |Support is added by holding the keys |
-|Star Maze|  2 |Support is added by holding the keys |
+|Star Maze| 2 |Support is added by holding the keys |
 |Star Raiders II| 2 |Support is added by holding the keys |
 |Stratos|2|Button 1 Shoot and button 2 Activate repair ship (formerly activated via the Space Bar) | 
 |Super Cobra|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
