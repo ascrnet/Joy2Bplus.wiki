@@ -25,7 +25,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Gremlins|2|Button 1: Sword and button 2: Flash Cube (formerly Shift)|
 |Hardball|  2 |Support is added by holding the keys |
 |James Bond|2| Button 1 Air missiles and button 2 Flare Bombs (formerly Fire button Air missiles and flare bombs) |
-|Kason's Tower| 2|address below is removed and bracket is added|
+|Kason's Tower| 2| Button 2 ducks (previously joystick down)|
 |Last Starfighter|  2 |Support is added by holding the keys |
 |Line-Up|2|button 2 undo piece (the same thing happens with the SHIFT key)|
 |Lode Runner| 2 | Support is added by holding the keys |
