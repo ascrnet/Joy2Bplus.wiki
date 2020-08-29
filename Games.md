@@ -29,7 +29,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Kason's Tower| 2| Button 2 ducks (previously joystick down)|
 |Last Starfighter| 2 |Support is added by holding the keys |
 |Line-Up|2|Button 2 undo piece (the same thing happens with the SHIFT key)|
-|Lode Runner| 2 | Support is added by holding the keys |
+|Lode Runner| 2 | Button 1 opens hole in the floor left side and button 2 opens hole in the floor right side (previously button opens hole in the floor right side) |
 |Raid Over Moscow| 2 |Support is added by holding the keys |
 |Reardoor| 3 |To shoot on the first door use button 1 on the second door button 2 and on the third door button 3 (previously it was with the keys 1,2, and 3)|
 |Roxblox|  2 |Reset the level use button 2 (before it was with the ESC key)|
