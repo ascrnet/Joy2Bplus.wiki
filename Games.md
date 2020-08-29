@@ -48,6 +48,8 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Spy Hunter|2|Support is added by holding the keys|
 |Star Maze|2|Support is added by holding the keys|
 |Star Raiders II|2|Support is added by holding the keys|
+|Star Trek|2|Left/Right: Steer ship, Up: Thrust, Button 1: Fire, Button 2: Photon Torpedoes, Down: Warp speed (it's still possible to steer in this mode). Formerly Left/Right: Steer ship, Up: Thrust, Button: Fire, Down: Photon Torpedoes, Hold the Button, then hold Down (yes, really): Warp speed  (it's still possible to steer in this mode)|
+|Star Trek|3|Left/Right: Steer ship, Up: Thrust, Button 1: Fire, Button 2: Warp Speed (it's still possible to steer in this mode), Button 3: Photon Torpedoes|
 |Stratos|2|Button 1 Shoot and button 2 Activate repair ship (formerly activated via the Space Bar)| 
 |Super Cobra|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |The Dreadnaught Factor|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
