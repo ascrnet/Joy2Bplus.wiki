@@ -37,6 +37,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Meteorites|2|Button 1 fire and button 2 hyperspace (before button fire and shift key hyperspace) |
 |Moon Patrol redux| 3|Select the type of joystick to use, one shot forward, two shot up and the last jump |
 |Night Mission| 2 |Left palette button 1 and right palette button 2 (previously two joysticks connected)|
+|Qix 5200|2| Hold Button 1 while drawing to perform fast draws and hold Button 2 while drawing to perform slow draws (before move the joystick to move the marker along the playfield, and to initiate/perform fast draws. Hold the fire button while drawing to perform slow draws) |
 |Satan's Hollow|2|Button 1 Shoot and button 2 Shield (Fire button shoot and Joystick Down Shield)|
 |Screaming Wings| 3 |Button 2 360° rotation and button 3 pump (previously the space key and D key were used) |
 |Screaming Wings 2020| 3 |Button 2 360° rotation and button 3 pump (previously the space key and D key were used) |
