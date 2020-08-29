@@ -43,8 +43,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Screaming Wings 2020| 3 |Button 2 360° rotation and button 3 pump (previously the space key and D key were used) |
 |Seafox|2|Button 1 Shoot torpedo upward and button 2 Shoot torpedo to the right (former controls: Tap and release button 1 to shoot a torpedo upward; hold down the button to shoot a torpedo to the right)|
 |Shamus Case II|  2 |See the map use button 2 (before it was with the space key)|
-|Spelunker|2| Additional controls: Button 2 + UP: Launch flare, Button 2 + DOWN: Place dynamite, Button 2 without UP or DOWN: Activate fan
-All of the above will still work if the player is moving left or right. Existing controls: Button 1 (Fire Button): Jump, F : Launch Flare (to deal with birds), D : Place dynamite (to blow up big "hills"), Space: Activate fan (to deal with ghosts) |
+|Spelunker|2| Additional controls: Button 2 + UP: Launch flare, Button 2 + DOWN: Place dynamite, Button 2 without UP or DOWN: Activate fan. All of the above will still work if the player is moving left or right. Existing controls: Button 1 (Fire Button): Jump, F : Launch Flare (to deal with birds), D : Place dynamite (to blow up big "hills"), Space: Activate fan (to deal with ghosts) |
 |Spelunker|3| Additional controls: Button 2 + UP: Launch flare, Button 2 + DOWN: Place dynamite, Button 3: Activate fan Phantom Blaster, All of the above will still work if the player is moving left or right|
 |Spy Hunter|2|Support is added by holding the keys|
 |Star Maze|2|Support is added by holding the keys|
