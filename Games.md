@@ -34,9 +34,10 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Reardoor| 3 |To shoot on the first door use button 1 on the second door button 2 and on the third door button 3 (previously it was with the keys 1,2, and 3)|
 |Roxblox|  2 |Reset the level use button 2 (before it was with the ESC key)|
 |Runner Bear|2|Select the type of joystick to use, the first button to shoot|
-|Satan's Hollow|2|Button 1 Shoot and button 2 Shield (Fire button shoot and Joystick Down Shield) |
+|Meteorites|2|Button 1 fire and button 2 hyperspace (before button fire and shift key hyperspace) |
 |Moon Patrol redux| 3|Select the type of joystick to use, one shot forward, two shot up and the last jump |
 |Night Mission| 2 |Left palette button 1 and right palette button 2 (previously two joysticks connected)|
+|Satan's Hollow|2|Button 1 Shoot and button 2 Shield (Fire button shoot and Joystick Down Shield)|
 |Screaming Wings| 3 |Button 2 360° rotation and button 3 pump (previously the space key and D key were used) |
 |Screaming Wings 2020| 3 |Button 2 360° rotation and button 3 pump (previously the space key and D key were used) |
 |Seafox|2|Button 1 Shoot torpedo upward and button 2 Shoot torpedo to the right (former controls: Tap and release button 1 to shoot a torpedo upward; hold down the button to shoot a torpedo to the right)|
