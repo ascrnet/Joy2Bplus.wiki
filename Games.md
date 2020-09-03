@@ -32,6 +32,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Lode Runner| 2 | Button 1 opens hole in the floor left side and button 2 opens hole in the floor right side (previously button opens hole in the floor right side) |
 |Raid Over Moscow|2|button 1 fire and button 2 open the hangar (formerly fire button and space key to open the hangar)|
 |Reardoor| 3 |To shoot on the first door use button 1 on the second door button 2 and on the third door button 3 (previously it was with the keys 1,2, and 3)|
+|Rockball|2| Left/Right:Rotate ship, Button 1 Shoot, Button 2: Thrust, Force spawning of player (previously Left/Right: Rotate ship, Fire Button: Shoot, Up: Thrust, Force spawning of player)|
 |Roxblox|  2 |Reset the level use button 2 (before it was with the ESC key)|
 |Runner Bear|2|Select the type of joystick to use, the first button to shoot|
 |Meteorites|2|Button 1 fire and button 2 hyperspace (before button fire and shift key hyperspace) |
