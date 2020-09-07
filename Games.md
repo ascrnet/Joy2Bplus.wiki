@@ -54,6 +54,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Star Trek|3|Left/Right: Steer ship, Up: Thrust, Button 1: Fire, Button 2: Warp Speed (it's still possible to steer in this mode), Button 3: Photon Torpedoes|
 |Stratos|2|Button 1 Shoot and button 2 Activate repair ship (formerly activated via the Space Bar)| 
 |Super Cobra|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
+|Tank Commander|3|Button 2 Air Strike "up/down controls plane; Button 1 fires" and button 3 view map "hold down the button to keep the map onscreen" (previously SELECT: Air Strike "up/down controls plane; Button 1 fires" and OPTION: View map "hold down the button to keep the map onscreen")|
 |The Dreadnaught Factor|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |Thrust|2|Button 2 activates the protective shield (previously the SELECT key)|
 |Twilight World|2|Button 2 activates invincibility (previously it was a space key)|
