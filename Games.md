@@ -57,6 +57,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Tank Commander|3|Button 2 Air Strike "up/down controls plane; Button 1 fires" and button 3 view map "hold down the button to keep the map onscreen" (previously SELECT: Air Strike "up/down controls plane; Button 1 fires" and OPTION: View map "hold down the button to keep the map onscreen")|
 |The Dreadnaught Factor|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |Thrust|2|Button 2 activates the protective shield (previously the SELECT key)|
+|Tutankham|3| Button 1 Shoot left, Button 2 Shoot right, Button 3: Flash bomb (previously which has dual-joystick functionality that mimics the original arcade game "joystick 2 left/right to shoot; joystick 2 button to activate Flash bombs")| 
 |Twilight World|2|Button 2 activates invincibility (previously it was a space key)|
 
 [Download each game](https://github.com/ascrnet/TestJoy2B/tree/master/games)
