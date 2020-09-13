@@ -45,7 +45,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Screaming Wings| 3 |Button 2 360° rotation and button 3 pump (previously the space key and D key were used) |
 |Screaming Wings 2020| 3 |Button 2 360° rotation and button 3 pump (previously the space key and D key were used) |
 |Seafox|2|Button 1 Shoot torpedo upward and button 2 Shoot torpedo to the right (former controls: Tap and release button 1 to shoot a torpedo upward; hold down the button to shoot a torpedo to the right)|
-|Shadow World|2|Button 1 Shoot and button 2 Smart Bomb (previously button 1 Shoot and Space bar Smart Bomb)
+|Shadow World|2|Button 1 Shoot and button 2 Smart Bomb (previously button 1 Shoot and Space bar Smart Bomb "this still works in this Joy2B version")
 |Shamus Case II|  2 |See the map use button 2 (before it was with the space key)|
 |Sinistar|2|Button 1 Shoot (or Fire Sinibomb if "Auto Shooting" is enabled) and button 2 Fire Sinibomb (previously fire button shoot (or Fire Sinibomb if "Auto Shooting" is enabled) and Space Bar fire Sinibomb)|
 |Spelunker|2| Additional controls: Button 2 + UP: Launch flare, Button 2 + DOWN: Place dynamite, Button 2 without UP or DOWN: Activate fan. All of the above will still work if the player is moving left or right. Existing controls: Button 1 (Fire Button): Jump, F : Launch Flare (to deal with birds), D : Place dynamite (to blow up big "hills"), Space: Activate fan (to deal with ghosts) |
