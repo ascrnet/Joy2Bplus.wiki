@@ -13,6 +13,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Boulder Dash II| 3 |Button 2 resets the level and button 3 returns to the menu (previously the ESC and OPTION keys were used)|
 |Boulder Dash| 3 |Button 2 resets the level and button 3 returns to the menu (previously the ESC and OPTION keys were used)|
 |Caverns of Callisto|2| Button 1 Shoot and button 2 Change the direction the player is facing (based on the current horizontal position of the joystick) to left, center, or right.|
+|Choplifter|2| Button 1 Shoot and Button 2 Change which way the helicopter is facing (previously press and release the fire button to shoot, Hold the fire button to change which way the helicopter is facing)|
 |Commando|2|Button 1 Shoot and button 2 Throw Grenade (formerly Down + Button 1)| 
 |Conan |2 | Button 1 Throw Sword and button 2 Jump (formerly UP on the controller) |
 |Countermeasure|2|  Button 1 Shoot and Button 2 Hold while moving the joystick to aim the turret|
