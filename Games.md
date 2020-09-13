@@ -4,8 +4,9 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 
 | Name of the game| Number of buttons | Change |
 | --- | --- | --- |
-|Airstrike II| 2 |Drop bombs use button 2 (before it was with the space key)|
-|Airstrike |2 | Button 1 Shoot and button 2 Bomb (formerly Space Bar) |
+|Airstrike II|2|Drop bombs use button 2 (before it was with the space key)|
+|Airstrike |2| Button 1 Shoot and button 2 Bomb (formerly Space Bar) |
+|Airball|2|Button 1 Jump and Button 2 Pick up/drop objects (replaces the OPTION button function) |
 |Bandits|2|Button 1 shoot and Button 2 Activate Shield - hold to continue using the shield (formerly UP on controller 1), release to stop using the shield (formerly DOWN on controller 1)|
 |Beamrider|2|Button 1 Shoot and button 2 Missile (formerly UP on the controller) |
 |Bellum|2| Now with separate fire (Button 1) and bomb (Button 2) buttons|
