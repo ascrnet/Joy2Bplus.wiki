@@ -22,6 +22,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Cultivation| 2 |Reset the level use button 2 (before it was with the space key)|
 |Defender| 3 | The keys were removed and support was added |
 |Dropzone| 3 | Support is added by holding the keys |
+|Druid| 3 | Button 1 Fire, Button 2 switch between water, fire, and lightning shots and button 3 switch golem between follow, wait, and send modes.|
 |Gauntlet| 2 | Button 1 Fire and button 2 Magic (formerly Fire Button and magic Space bar|
 |Gemdrop | 2 | Press OPTION to change the joystick type to SEGA, button 1 takes object and button 2 pulls object|
 |Gigablast| 2 |Support is added by holding the keys |
