@@ -1,5 +1,7 @@
 This modification is to adapt a nes gamepad to ATARI but adding Joy 2B+ support to use the B button as the second button and the START button as the third button.
 
+![nes01](https://github.com/ascrnet/TestJoy2B/blob/master/img/nesjoy2b01.jpg)
+
 Remove its chip and cable from the pcb board.
 
 ![nes02](https://github.com/ascrnet/TestJoy2B/blob/master/img/nesjoy2b02.jpg)
