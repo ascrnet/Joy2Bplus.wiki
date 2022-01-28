@@ -7,6 +7,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Airstrike II|2|Drop bombs use button 2 (before it was with the space key)|
 |Airstrike |2| Button 1 Shoot and button 2 Bomb (formerly Space Bar) |
 |Airball|2|Button 1 Jump and Button 2 Pick up/drop objects (replaces the OPTION button function) |
+|Atlantis|3|retains its original controls, support is added for shooting from the right with button 2 and from the left with button 3.|
 |Bandits|2|Button 1 shoot and Button 2 Activate Shield - hold to continue using the shield (formerly UP on controller 1), release to stop using the shield (formerly DOWN on controller 1)|
 |Beamrider|2|Button 1 Shoot and button 2 Missile (formerly UP on the controller) |
 |Beer Belly Burt in Brew Biz|2| Button 1 Shoot and Button 2 Jump "combine with Left/Right to jump left/right" (previously UP Jump "combine with Left/Right to jump left/right", Climb stairs, Climb up conveyor belts, Climb up ladders and Fire button Shoot) |
