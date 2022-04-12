@@ -62,6 +62,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Star Raiders II|2|Support is added by holding the keys|
 |Star Trek|2|Left/Right: Steer ship, Up: Thrust, Button 1: Fire, Button 2: Photon Torpedoes, Down: Warp speed (it's still possible to steer in this mode). Formerly Left/Right: Steer ship, Up: Thrust, Button: Fire, Down: Photon Torpedoes, Hold the Button, then hold Down (yes, really): Warp speed  (it's still possible to steer in this mode)|
 |Star Trek|3|Left/Right: Steer ship, Up: Thrust, Button 1: Fire, Button 2: Warp Speed (it's still possible to steer in this mode), Button 3: Photon Torpedoes|
+|StarMaster|2|button 1 shot and button 2 map|
 |Stratos|2|Button 1 Shoot and button 2 Activate repair ship (formerly activated via the Space Bar)| 
 |Super Cobra|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |Tank Commander|3|Button 2 Air Strike "up/down controls plane; Button 1 fires" and button 3 view map "hold down the button to keep the map onscreen" (previously SELECT: Air Strike "up/down controls plane; Button 1 fires" and OPTION: View map "hold down the button to keep the map onscreen")|
