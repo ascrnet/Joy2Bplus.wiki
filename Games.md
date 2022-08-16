@@ -4,6 +4,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 
 | Name of the game| Number of buttons | Change |
 | --- | --- | --- |
+|Abu Simbel Profanation|2|Button one normal jump and button two short jump|
 |Airstrike II|2|Drop bombs use button 2 (before it was with the space key)|
 |Airstrike |2| Button 1 Shoot and button 2 Bomb (formerly Space Bar) |
 |Airball|2|Button 1 Jump and Button 2 Pick up/drop objects (replaces the OPTION button function) |
