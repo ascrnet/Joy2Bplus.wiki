@@ -68,6 +68,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Stratos|2|Button 1 Shoot and button 2 Activate repair ship (formerly activated via the Space Bar)| 
 |Super Cobra|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |Tank Commander|3|Button 2 Air Strike "up/down controls plane; Button 1 fires" and button 3 view map "hold down the button to keep the map onscreen" (previously SELECT: Air Strike "up/down controls plane; Button 1 fires" and OPTION: View map "hold down the button to keep the map onscreen")|
+|Technical Difficulties No Internet|2|First button jump and second button duck|
 |The Dreadnaught Factor|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |Thrust|2|Button 2 activates the protective shield (previously the SELECT key)|
 |Time Wizard Deluxe Edition|3|First button jump, second button go back in time and third button restart the level|
