@@ -2,6 +2,8 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 
 [![Video](https://img.youtube.com/vi/EOBmjwyS6Fs/0.jpg)](https://www.youtube.com/watch?v=EOBmjwyS6Fs)
 
+[Download each game](https://github.com/ascrnet/TestJoy2B/tree/master/games)
+
 | Name of the game| Number of buttons | Change |
 | --- | --- | --- |
 |Abu Simbel Profanation|2|Button one normal jump and button two short jump|
@@ -30,10 +32,10 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Gigablast| 2 |Support is added by holding the keys |
 |Green Beret| 2 |Button 1 knife use and button 2 shoot bazooka (formerly activated via the Space Bar)|
 |Gremlins|2|Button 1 Sword and button 2 Flash Cube (formerly Shift)|
+|H.E.R.O.|2| The second button is now used to place the bombs. The previous method of placing them has been eliminated.|
 |Hans Kloss|2|Button 1 collect objects and button 2 view map (formerly letter M)|
 |Hardball| 2 |Support is added by holding the keys |
 |Hawkquest|2| Button 1 Shoot and button 2 Bomb (formerly fire button Shoot, fire button + UP or Fire Button + Down Drop Bomb)|
-|H.E.R.O.|2| The second button is now used to place the bombs. The previous method of placing them has been eliminated.|
 |James Bond|2| Button 1 Air missiles and button 2 Flare Bombs (formerly Fire button Air missiles and flare bombs) |
 |Kason's Tower| 2| Button 2 ducks (previously joystick down)|
 |Last Starfighter| 2 |Support is added by holding the keys |
@@ -72,8 +74,7 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Technical Difficulties No Internet|2|First button jump and second button duck|
 |The Dreadnaught Factor|2|Now with separate fire (Button 1) and bomb (Button 2) buttons|
 |Thrust|2|Button 2 activates the protective shield (previously the SELECT key)|
+[Tiger Attack|2|The second button is now used to drop bombs. The previous method of dropping bombs has been eliminated.|
 |Time Wizard Deluxe Edition|3|First button jump, second button go back in time and third button restart the level|
 |Tutankham|3| Button 1 Shoot left, Button 2 Shoot right, Button 3: Flash bomb (previously which has dual-joystick functionality that mimics the original arcade game "joystick 2 left/right to shoot; joystick 2 button to activate Flash bombs")| 
 |Twilight World|2|Button 2 activates invincibility (previously it was a space key)|
-
-[Download each game](https://github.com/ascrnet/TestJoy2B/tree/master/games)
