@@ -31,8 +31,9 @@ All the games here are modified to have support for Joy 2B+ these can be tested 
 |Green Beret| 2 |Button 1 knife use and button 2 shoot bazooka (formerly activated via the Space Bar)|
 |Gremlins|2|Button 1 Sword and button 2 Flash Cube (formerly Shift)|
 |Hans Kloss|2|Button 1 collect objects and button 2 view map (formerly letter M)|
-|Hardball|  2 |Support is added by holding the keys |
+|Hardball| 2 |Support is added by holding the keys |
 |Hawkquest|2| Button 1 Shoot and button 2 Bomb (formerly fire button Shoot, fire button + UP or Fire Button + Down Drop Bomb)|
+|H.E.R.O.|2| The second button is now used to place the bombs. The previous method of placing them has been eliminated.|
 |James Bond|2| Button 1 Air missiles and button 2 Flare Bombs (formerly Fire button Air missiles and flare bombs) |
 |Kason's Tower| 2| Button 2 ducks (previously joystick down)|
 |Last Starfighter| 2 |Support is added by holding the keys |
